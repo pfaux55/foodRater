@@ -297,10 +297,56 @@ h2 {
   }
 
   .matchup-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
   }
 
   .food-copy {
-    align-items: center;
+    padding: 12px;
+    flex-direction: column;
+    align-items: start;
+  }
+
+  .food-name {
+    font-size: 1.1rem;
+  }
+
+  .food-tagline {
+    font-size: 0.82rem;
+  }
+
+  .vote-label {
+    padding: 6px 10px;
+    font-size: 0.78rem;
   }
 }
+
+@media (max-width: 420px) {
+  .battle-panel,
+  .leaderboard-panel {
+    padding: 14px;
+  }
+
+  .matchup-grid {
+    gap: 10px;
+  }
+
+  .food-copy {
+    padding: 10px;
+  }
+
+  .food-name {
+    font-size: 0.98rem;
+  }
+
+  .food-tagline {
+    margin-top: 4px;
+    font-size: 0.76rem;
+  }
+
+  .vote-label {
+    width: 100%;
+    text-align: center;
+  }
+}
+

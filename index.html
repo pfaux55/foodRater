@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoodRater</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <p class="eyebrow">Head-to-head voting</p>
+      <h1>FoodRater</h1>
+      <p class="hero-copy">Pick the better-looking bite. Each click updates the rankings and the leaderboard stays visible for every food type.</p>
+    </header>
+
+    <main class="layout">
+      <section class="battle-panel" aria-labelledby="battle-title">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">Current matchup</p>
+            <h2 id="battle-title">Choose one</h2>
+          </div>
+          <button id="resetButton" class="ghost-button" type="button">Reset Scores</button>
+        </div>
+
+        <div id="matchup" class="matchup-grid" aria-live="polite"></div>
+      </section>
+
+      <aside class="leaderboard-panel" aria-labelledby="leaderboard-title">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">Live standings</p>
+            <h2 id="leaderboard-title">Leaderboard</h2>
+          </div>
+          <p id="roundCount" class="round-count">0 votes</p>
+        </div>
+        <div id="leaderboard" class="leaderboard-list"></div>
+      </aside>
+    </main>
+  </div>
+
+  <template id="foodCardTemplate">
+    <button class="food-card" type="button">
+      <div class="food-image-wrap">
+        <img class="food-image" alt="">
+      </div>
+      <div class="food-copy">
+        <div>
+          <p class="food-name"></p>
+          <p class="food-tagline"></p>
+        </div>
+        <span class="vote-label">Vote</span>
+      </div>
+    </button>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
